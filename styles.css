@@ -499,3 +499,13 @@ button:focus-visible {
     color: inherit;
     text-decoration: underline;
 }
+
+.permission-desc a,
+.section p a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.section h3 {
+    margin: 20px 0 8px;
+}
