@@ -494,3 +494,8 @@ button:focus-visible {
         transition: none !important;
     }
 }
+
+.footer a {
+    color: inherit;
+    text-decoration: underline;
+}
